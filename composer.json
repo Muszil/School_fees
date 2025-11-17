@@ -1,0 +1,6 @@
+{
+    "require": {
+        "cloudinary-labs/cloudinary-laravel": "^3.0",
+        "laravel/framework": "^12.38"
+    }
+}
